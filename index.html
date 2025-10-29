@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Los Colores Primarios — Proyecto Educativo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Proyecto didáctico sobre los colores primarios. Secciones para adultos y para niños, con actividades e ideas.">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Los Colores Primarios</h1>
+      <p class="subtitle">Aprendemos jugando: rojo, azul y amarillo — recursos para docentes, familias y niños.</p>
+      <nav class="tabs" role="tablist" aria-label="Secciones">
+        <button id="tab-adultos" role="tab" aria-controls="panel-adultos" aria-selected="true" class="tab-btn active">Adultos</button>
+        <button id="tab-ninos" role="tab" aria-controls="panel-ninos" aria-selected="false" class="tab-btn">Niños</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Adultos -->
+    <section id="panel-adultos" role="tabpanel" aria-labelledby="tab-adultos" class="panel">
+      <h2>Sección para Adultos</h2>
+      <p class="lead">Información pedagógica, objetivos y guía didáctica para aplicar las 5 clases sobre los colores primarios.</p>
+
+      <article class="card">
+        <h3>Fundamentación</h3>
+        <p>El reconocimiento de los colores primarios constituye un contenido fundamental en el Nivel Inicial: favorece la percepción visual, la clasificación, la discriminación y la expresión mediante experiencias artísticas, lúdicas y tecnológicas.</p>
+      </article>
+
+      <article class="card">
+        <h3>Objetivos</h3>
+        <ul>
+          <li>Reconocer y nombrar los colores primarios: rojo, azul y amarillo.</li>
+          <li>Explorar colores mediante actividades artísticas y lúdicas.</li>
+          <li>Identificar los colores en el entorno cotidiano.</li>
+          <li>Integrar movimiento y juego para reforzar el aprendizaje.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Resumen de las 5 clases</h3>
+        <ol>
+          <li><strong>Clase 1:</strong> Descubriendo y nombrando los colores. Actividad: clasificación de objetos.</li>
+          <li><strong>Clase 2:</strong> Pintura con témperas. Observación de obras (p.ej. Mondrian).</li>
+          <li><strong>Clase 3:</strong> Búsqueda del tesoro en el entorno y registro fotográfico.</li>
+          <li><strong>Clase 4:</strong> Juegos corporales con colores y música.</li>
+          <li><strong>Clase 5:</strong> Producción final: "Mi libro de colores".</li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h3>Recursos y evaluación</h3>
+        <p>Materiales: témperas, pinceles, hojas, tablet/celular para registro, aros, globos y equipo de audio. Evaluación: observación directa, verbalización por parte de los niños y productos finales (mini-libro).</p>
+      </article>
+
+      <article class="card video-card">
+        <h3>Video recomendado</h3>
+        <p>Se puede usar el siguiente video como complemento en la clase (anexo en la planificación).</p>
+        <div class="video-wrap">
+          <!-- YouTube embebido (link proveniente del archivo de planificación). -->
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/Ws2zVXQCcJo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Ideas ampliadas</h3>
+        <p>Para profundizar: relacionar los colores con emociones (rojo = energía/alegría, azul = calma/observación, amarillo = curiosidad/creatividad), integrar tecnología con registro fotográfico y trabajos digitales, y fomentar la reflexión verbal al finalizar cada actividad.</p>
+      </article>
+
+      <footer class="panel-footer">
+        <p>Basado en la planificación original cargada por el usuario. Puedes descargar el contenido de la página desde el botón inferior.</p>
+        <a class="btn" href="index.html" download>Descargar esta página (HTML)</a>
+      </footer>
+    </section>
+
+    <!-- Niños -->
+    <section id="panel-ninos" role="tabpanel" aria-labelledby="tab-ninos" class="panel hidden">
+      <h2>¡Hola! Vamos a jugar con los colores</h2>
+      <p class="lead">Tocá los botones grandes para aprender y escuchar pequeñas sorpresas.</p>
+
+      <div class="play-area">
+        <div class="color-row">
+          <button class="color-block" data-color="rojo" aria-label="Rojo">
+            <svg viewBox="0 0 100 100" class="emoji"><circle cx="50" cy="50" r="45"/></svg>
+            <span>Rojo</span>
+          </button>
+
+          <button class="color-block" data-color="azul" aria-label="Azul">
+            <svg viewBox="0 0 100 100" class="emoji"><circle cx="50" cy="50" r="45"/></svg>
+            <span>Azul</span>
+          </button>
+
+          <button class="color-block" data-color="amarillo" aria-label="Amarillo">
+            <svg viewBox="0 0 100 100" class="emoji"><circle cx="50" cy="50" r="45"/></svg>
+            <span>Amarillo</span>
+          </button>
+        </div>
+
+        <div id="kid-feedback" class="kid-feedback" aria-live="polite">
+          <h3>¿Qué vemos?</h3>
+          <p id="kid-text">Tocá un color grande para descubrir objetos del mismo color.</p>
+          <div class="examples" id="examples"></div>
+        </div>
+      </div>
+
+      <div class="activity-card card">
+        <h3>Mini actividad: Busca en tu casa</h3>
+        <p>Pide a un adulto que te ayude a buscar <strong>3</strong> objetos de cada color. Sacá fotos o dibujalos en tu mini-libro.</p>
+        <div class="video-wrap small">
+          <iframe width="420" height="236" src="https://www.youtube.com/embed/Ws2zVXQCcJo" title="Video para niños" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <footer class="panel-footer">
+        <p>¡Buen trabajo! Al terminar, podés crear tu propio libro de colores con hojas, pegamento y revistas.</p>
+        <a class="btn" href="index.html" download>Descargar esta página (HTML)</a>
+      </footer>
+    </section>
+  </main>
+
+  <aside class="floating-badge" aria-hidden="true">
+    <svg width="48" height="48" viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.3L20 22l-8-5-8 5 1.5-8.7L0 9h7z" fill="currentColor"/></svg>
+  </aside>
+
+  <script>
+    // Tab switching
+    const tabAdultos = document.getElementById('tab-adultos');
+    const tabNinos = document.getElementById('tab-ninos');
+    const panelAdultos = document.getElementById('panel-adultos');
+    const panelNinos = document.getElementById('panel-ninos');
+
+    function showPanel(panelToShow, tabButton) {
+      [panelAdultos, panelNinos].forEach(p => p.classList.add('hidden'));
+      [tabAdultos, tabNinos].forEach(b => b.classList.remove('active'));
+      panelToShow.classList.remove('hidden');
+      tabButton.classList.add('active');
+      tabButton.setAttribute('aria-selected', 'true');
+    }
+
+    tabAdultos.addEventListener('click', () => showPanel(panelAdultos, tabAdultos));
+    tabNinos.addEventListener('click', () => showPanel(panelNinos, tabNinos));
+
+    // Kids interactions
+    const examples = {
+      rojo: ['manzana', 'camión', 'flor roja', 'gorro'],
+      azul: ['cielo', 'mar', 'jean', 'pelota'],
+      amarillo: ['sol', 'bananas', 'pato', 'lapicera']
+    };
+
+    const colorBlocks = document.querySelectorAll('.color-block');
+    const kidText = document.getElementById('kid-text');
+    const examplesWrap = document.getElementById('examples');
+
+    colorBlocks.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const color = btn.getAttribute('data-color');
+        kidText.textContent = `¡Excelente! Aquí hay cosas ${color}:`;
+        examplesWrap.innerHTML = '';
+        examples[color].forEach(it => {
+          const el = document.createElement('div');
+          el.className = 'example';
+          el.textContent = it;
+          examplesWrap.appendChild(el);
+        });
+        // Simple visual feedback
+        btn.classList.add('pop');
+        setTimeout(() => btn.classList.remove('pop'), 300);
+        // Play a short beep using Web Audio API
+        try {
+          const ctx = new (window.AudioContext || window.webkitAudioContext)();
+          const o = ctx.createOscillator();
+          const g = ctx.createGain();
+          o.type = 'sine';
+          o.frequency.value = color === 'rojo' ? 440 : color === 'azul' ? 523 : 659;
+          o.connect(g);
+          g.connect(ctx.destination);
+          o.start();
+          g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.25);
+          o.stop(ctx.currentTime + 0.26);
+        } catch(e) {
+          // ignore audio on unsupported browsers
+        }
+      });
+    });
+  </script>
+</body>
+</html>
